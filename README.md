@@ -120,8 +120,8 @@ A programming-related project exploring web development and interactive experien
 An e-commerce website project focused on creating an online shopping experience, showcasing product listings and commerce-related functionality.
 
 [↗ Explore Repository](https://github.com/Daanish4237/Commerce-Website)
----
 
+---
 
 # `04` — GitHub Analytics
 
