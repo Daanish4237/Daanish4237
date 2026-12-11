@@ -13,11 +13,25 @@
 # `01` — About Me
 <table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="60%" valign="top">
+<td width="30%" valign="top">
 
-I'm a CS student from Malaysia, pursuing a Bachelor of Computer Science (Hons.) in Software Engineering at Multimedia University (MMU). I like writing clean code (when it compiles), exploring how computers actually work under the hood, and slowly mastering the art of not Googling every error message.
+👋 Hey, I'm Daanish Nair!
 
-These days I'm building with C++, JavaScript and Python — from offline-first PWAs and web apps to C++ systems projects. I'm still early in the journey, but that's the fun part.
+Computer Science student and software developer passionate about building practical applications, exploring emerging technologies, and solving real-world problems through code.
+
+💻 About Me
+
+🎓 Pursuing a Bachelor's Degree in Computer Science.
+
+🚀 Building web applications and software projects.
+
+🧠 Interested in AI integration, backend engineering, and software architecture.
+
+🛠️ Enjoy turning ideas into functional applications.
+
+🌱 Continuously learning and improving my technical skills.
+
+🎯 Aspiring Software Engineer.
 
 </td>
 <td width="40%" valign="middle" align="right">
