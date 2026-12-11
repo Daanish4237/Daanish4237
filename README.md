@@ -1,14 +1,12 @@
+![Animated Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:1d4ed8,100:7c3aed&height=250&section=header&text=DAANISH%20NAIR&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20AI&descAlignY=59&descSize=14)
 
+![Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+software+that+solves+real+problems.;Full-Stack+Developer+in+Progress.;Exploring+AI%2C+Backend+Systems+%26+Architecture.;Turning+ideas+into+working+applications.)
 
-\<p align="center">
+![Focus](https://img.shields.io/badge/FOCUS-Software%20Engineering-2563eb?style=for-the-badge)
+![Interest](https://img.shields.io/badge/INTEREST-AI%20%26%20Backend-7c3aed?style=for-the-badge)
+![Mindset](https://img.shields.io/badge/MINDSET-Always%20Building-0891b2?style=for-the-badge)
 
-
-
-\</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-Software%20Engineering-2563eb?style=for-the-badge](https://img.shields.io/badge/FOCUS-Software%20Engineering-2563eb?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/INTEREST-AI%20%26%20Backend-7c3aed?style=for-the-badge](https://img.shields.io/badge/INTEREST-AI%20%26%20Backend-7c3aed?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/MINDSET-Always%20Building-0891b2?style=for-the-badge](https://img.shields.io/badge/MINDSET-Always%20Building-0891b2?style=for-the-badge)" /> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Daanish4237&style=flat-square&color=2563eb&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Daanish4237\&style=flat-square\&color=2563eb\&label=PROFILE+VIEWS)" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Daanish4237&style=flat-square&color=2563eb&label=PROFILE+VIEWS)
 
 ---
 
@@ -30,32 +28,32 @@ I'm Daanish Nair, a Computer Science student and aspiring Software Engineer inte
 
 ### Languages & Core Technologies
 
-
-
-
-
-\
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Frontend & Backend
 
-
-
-\
-
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
 ### Databases, AI & Infrastructure
 
-
-
-
-
-\
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ### Visual Technology Stack
 
-
+![Technology Icons](https://skillicons.dev/icons?i=js,ts,java,python,react,vite,nodejs,express,postgres,supabase,git,github,vercel,vscode&perline=7)
 
 ---
 
@@ -119,32 +117,33 @@ A programming-related project exploring web development and interactive experien
 
 # `04` — GitHub Analytics
 
-\<p align="center">   \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=Daanish4237&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-stats-extended.vercel.app/api?username=Daanish4237\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs?username=Daanish4237&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs?username=Daanish4237\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Daanish4237&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Daanish4237&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Daanish4237\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Daanish4237&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-# `05` — Currently Exploring
+# `05` — Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Daanish4237&theme=tokyonight&hide_border=true)
+
+---
+
+# `06` — Currently Exploring
 
 - Full-Stack Application Development
 - Artificial Intelligence & Local LLMs
 - Backend Engineering & API Design
 - Software Architecture
 - Data Structures & Algorithms
-- Scalable and maintainable systems
+- Scalable and Maintainable Systems
 
 ---
 
-# `06` — Connect With Me
+# `07` — Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Daanish4237](https://github.com/Daanish4237)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daanish4237)
 
-\<p align="center">
-&#x20; \<i>Building. Experimenting. Learning. Improving.\</i>
-\</p>
+> *Building. Experimenting. Learning. Improving.*
 
+![Animated Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,45:1d4ed8,100:020617&height=140&section=footer)
