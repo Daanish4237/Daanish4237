@@ -27,7 +27,7 @@ I'm Daanish Nair, a Computer Science student and aspiring Software Engineer inte
 </td>
 <td width="40%" valign="middle">
 
-<img src="./images/workspace.png" width="100%">
+<img src="./images/workspace.jpg" width="100%" alt="Workspace with a coding setup">
 
 </td>
 </tr>
