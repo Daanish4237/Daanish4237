@@ -13,25 +13,21 @@
 # `01` — About Me
 <table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="60%" valign="top">
-> **I don't just want to write code. I want to build things that make a difference.**
+<td width="72%" valign="top">
 
-I'm Daanish Nair, a Computer Science student and aspiring Software Engineer interested in building practical software, developing intelligent applications, and understanding how systems work behind the scenes.
+I'm a CS student from Malaysia, pursuing a Bachelor of Computer Science (Hons.) in Software Engineering at Multimedia University (MMU). I like writing clean code (when it compiles), exploring how computers actually work under the hood, and slowly mastering the art of not Googling every error message.
 
-- 🎓 Bachelor's Degree in Computer Science
-- 💻 Interested in full-stack and software engineering
-- 🤖 Exploring artificial intelligence and AI-powered applications
-- ⚙️ Interested in backend systems, APIs and software architecture
-- 🚀 Constantly experimenting, building and learning
+These days I'm building with C++, JavaScript and Python — from offline-first PWAs and web apps to C++ systems projects. I'm still early in the journey, but that's the fun part.
 
 </td>
-<td width="40%" valign="top" align="right" style="padding:0">
+<td width="28%" valign="top" align="right">
 
-<img src="./images/workspace.jpg" width="100%" style="display:block" alt="Workspace with a coding setup">
+<img src="./images/workspace.jpg" width="280" alt="Workspace with a coding setup">
 
 </td>
 </tr>
 </table>
+
 ---
 
 # `02` — Technical Arsenal
@@ -177,7 +173,7 @@ An e-commerce website project focused on creating an online shopping experience,
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="mailto:daanishnair0@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=github&logoColor=white" alt="Gmail"/>
   </a>
 </p>
 
