@@ -22,7 +22,7 @@ These days I'm building with C++, JavaScript and Python — from offline-first P
 </td>
 <td width="28%" valign="top" align="right">
 
-<img src="./images/workspace.jpg" width="280" height="158" style="object-fit: cover; object-position: center;" alt="Workspace with a coding setup">
+<img src="./images/workspace@2x.jpg" width="280" height="158" decoding="async" alt="Workspace with a coding setup">
 
 </td>
 </tr>
