@@ -11,7 +11,9 @@
 ---
 
 # `01` — About Me
-
+<table>
+<tr>
+<td width="60%" valign="top">
 > **I don't just want to write code. I want to build things that make a difference.**
 
 I'm Daanish Nair, a Computer Science student and aspiring Software Engineer interested in building practical software, developing intelligent applications, and understanding how systems work behind the scenes.
@@ -22,6 +24,14 @@ I'm Daanish Nair, a Computer Science student and aspiring Software Engineer inte
 - ⚙️ Interested in backend systems, APIs and software architecture
 - 🚀 Constantly experimenting, building and learning
 
+</td>
+<td width="40%" valign="middle">
+
+<img src="./images/workspace.png" width="100%">
+
+</td>
+</tr>
+</table>
 ---
 
 # `02` — Technical Arsenal
