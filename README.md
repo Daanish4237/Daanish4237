@@ -150,7 +150,27 @@ An e-commerce website project focused on creating an online shopping experience,
 
 # `07` — Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daanish4237)
+## 🌐 Connect With Me
+
+<p align="center">
+  Connect with me through my social platforms!
+</p>
+
+<p align="center">
+  <a href="https://github.com/Daanish4237">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/daanishnair/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/daanishnair/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:daanishnair0@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
 
 > *Building. Experimenting. Learning. Improving.*
 
