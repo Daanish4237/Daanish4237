@@ -13,16 +13,16 @@
 # `01` — About Me
 <table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="72%" valign="top">
+<td width="60%" valign="top">
 
 I'm a CS student from Malaysia, pursuing a Bachelor of Computer Science (Hons.) in Software Engineering at Multimedia University (MMU). I like writing clean code (when it compiles), exploring how computers actually work under the hood, and slowly mastering the art of not Googling every error message.
 
 These days I'm building with C++, JavaScript and Python — from offline-first PWAs and web apps to C++ systems projects. I'm still early in the journey, but that's the fun part.
 
 </td>
-<td width="28%" valign="top" align="right">
+<td width="40%" valign="top" align="right">
 
-<img src="./images/workspace.png" width="325" height="194" decoding="async" alt="Workspace with a coding setup">
+<img src="./images/workspace-2x.png" width="400" height="239" decoding="async" alt="Workspace with a coding setup">
 
 </td>
 </tr>
