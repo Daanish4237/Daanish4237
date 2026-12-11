@@ -11,7 +11,7 @@
 ---
 
 # `01` — About Me
-<table>
+<table border="0" cellspacing="0" cellpadding="0">
 <tr>
 <td width="60%" valign="top">
 > **I don't just want to write code. I want to build things that make a difference.**
@@ -25,9 +25,9 @@ I'm Daanish Nair, a Computer Science student and aspiring Software Engineer inte
 - 🚀 Constantly experimenting, building and learning
 
 </td>
-<td width="40%" valign="middle">
+<td width="40%" valign="top" align="right" style="padding:0">
 
-<img src="./images/workspace.jpg" width="100%" alt="Workspace with a coding setup">
+<img src="./images/workspace.jpg" width="100%" style="display:block" alt="Workspace with a coding setup">
 
 </td>
 </tr>
