@@ -20,9 +20,9 @@ I'm a CS student from Malaysia, pursuing a Bachelor of Computer Science (Hons.) 
 These days I'm building with C++, JavaScript and Python — from offline-first PWAs and web apps to C++ systems projects. I'm still early in the journey, but that's the fun part.
 
 </td>
-<td width="40%" valign="top" align="right">
+<td width="40%" valign="middle" align="right">
 
-<img src="./images/workspace-2x.png" width="400" height="239" decoding="async" alt="Workspace with a coding setup">
+<img src="./images/workspace-2x.png" width="360" height="215" decoding="async" alt="Workspace with a coding setup">
 
 </td>
 </tr>
