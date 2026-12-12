@@ -15,7 +15,7 @@
 <tr>
 <td width="30%" valign="top">
 
-👋 Hey, I'm Daanish Nair!
+ Hey, I'm Daanish Nair!
 
 Computer Science student and software developer passionate about building practical applications, exploring emerging technologies, and solving real-world problems through code.
 
@@ -79,7 +79,7 @@ Computer Science student and software developer passionate about building practi
 
 # `03` — Selected Projects
 
-### 🚌 Bus Tracking System
+###  Bus Tracking System
 
 **Web Development · Mapping · Location Services**
 
@@ -89,7 +89,7 @@ A bus tracking application featuring interactive maps and location visualization
 
 [↗ Explore Repository](https://github.com/Daanish4237/bus-tracking-system)
 
-### 🤖 Nova AI
+###  Nova AI
 
 **Artificial Intelligence · Backend Engineering**
 
@@ -105,19 +105,19 @@ A project focused on animal adoption and welfare, using technology to help conne
 
 [↗ Explore Repository](https://github.com/Daanish4237/animal-shelter)
 
-### ⚡ TaskFlow
+###  TaskFlow
 
 **Productivity · Application Development**
 
 A task-management project focused on organising work and tracking progress.
 
-### 🎯 Goal Tracking Website
+###  Goal Tracking Website
 
 **Web Development · Productivity**
 
 A productivity-focused website designed to help users manage goals and monitor their progress.
 
-### 🌐 Portfolio Website
+###  Portfolio Website
 
 **Personal Branding · Web Development**
 
@@ -125,7 +125,7 @@ A personal portfolio showcasing my development journey and projects.
 
 [↗ Explore Repository](https://github.com/Daanish4237/Portfolio-Website)
 
-### 🐱 Coding with Cats
+###  Coding with Cats
 
 **Web Development**
 
@@ -133,7 +133,7 @@ A programming-related project exploring web development and interactive experien
 
 [↗ Explore Repository](https://github.com/Daanish4237/Coding-with-Cats-main)
 
-### 🛒 Commerce Website
+###  Commerce Website
 
 **E-Commerce · Web Development**
 
@@ -170,7 +170,7 @@ An e-commerce website project focused on creating an online shopping experience,
 
 # `07` — Connect With Me
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="center">
   Connect with me through my social platforms!
